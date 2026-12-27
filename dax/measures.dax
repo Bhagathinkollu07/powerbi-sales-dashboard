@@ -1,0 +1,58 @@
+// Put these in a "Measures" table (Enter Data > empty table named _Measures).
+
+Total Sales = SUM ( Sales[SalesAmount] )
+
+Total Cost = SUM ( Sales[CostAmount] )
+
+Profit = [Total Sales] - [Total Cost]
+
+Profit Margin % = DIVIDE ( [Profit], [Total Sales] )
+
+Orders = COUNTROWS ( Sales )
+
+Units Sold = SUM ( Sales[Quantity] )
+
+Avg Order Value = DIVIDE ( [Total Sales], [Orders] )
+
+// ----- time intelligence -----
+Sales LY = CALCULATE ( [Total Sales], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+
+Sales YoY Growth % = DIVIDE ( [Total Sales] - [Sales LY], [Sales LY] )
+
+Sales YTD = TOTALYTD ( [Total Sales], 'Date'[Date] )
+
+Sales MoM Growth % =
+VAR PrevMonth = CALCULATE ( [Total Sales], DATEADD ( 'Date'[Date], -1, MONTH ) )
+RETURN DIVIDE ( [Total Sales] - PrevMonth, PrevMonth )
+
+Sales 3M Rolling Avg =
+AVERAGEX (
+    DATESINPERIOD ( 'Date'[Month Start], MAX ( 'Date'[Date] ), -3, MONTH ),
+    CALCULATE ( [Total Sales] )
+)
+
+// ----- targets vs actuals -----
+Target = SUM ( Targets[TargetAmount] )
+
+Variance to Target = [Total Sales] - [Target]
+
+% of Target = DIVIDE ( [Total Sales], [Target] )
+
+Target Status =
+SWITCH (
+    TRUE (),
+    ISBLANK ( [Target] ), "No target",
+    [% of Target] >= 1, "On target",
+    [% of Target] >= 0.9, "Close",
+    "Below target"
+)
+
+// ----- ranking -----
+Product Rank by Sales =
+RANKX ( ALLSELECTED ( Products[Product] ), [Total Sales], , DESC, DENSE )
+
+Top Product =
+FIRSTNONBLANK (
+    TOPN ( 1, VALUES ( Products[Product] ), [Total Sales], DESC ),
+    1
+)
