@@ -1,0 +1,81 @@
+ProductID,Product,Category,UnitCost,UnitPrice
+1,Office Supplies 01,Office Supplies,251.54,330.9
+2,Furniture 02,Furniture,359.3,631.2
+3,Technology 03,Technology,311.17,476.52
+4,Breakroom 04,Breakroom,93.18,121.91
+5,Office Supplies 05,Office Supplies,122.87,212.62
+6,Furniture 06,Furniture,349.93,554.62
+7,Technology 07,Technology,6.09,9.39
+8,Breakroom 08,Breakroom,329.21,469.38
+9,Office Supplies 09,Office Supplies,319.64,462.38
+10,Furniture 10,Furniture,189.3,254.36
+11,Technology 11,Technology,124.0,151.63
+12,Breakroom 12,Breakroom,114.26,197.18
+13,Office Supplies 13,Office Supplies,104.93,155.36
+14,Furniture 14,Furniture,180.25,275.53
+15,Technology 15,Technology,203.8,283.95
+16,Breakroom 16,Breakroom,223.18,368.42
+17,Office Supplies 17,Office Supplies,398.22,483.88
+18,Furniture 18,Furniture,317.89,452.46
+19,Technology 19,Technology,250.38,305.02
+20,Breakroom 20,Breakroom,395.63,503.93
+21,Office Supplies 21,Office Supplies,89.26,158.91
+22,Furniture 22,Furniture,67.44,107.54
+23,Technology 23,Technology,246.57,359.24
+24,Breakroom 24,Breakroom,21.4,32.4
+25,Office Supplies 25,Office Supplies,18.13,31.25
+26,Furniture 26,Furniture,207.9,292.42
+27,Technology 27,Technology,188.62,293.15
+28,Breakroom 28,Breakroom,367.2,591.27
+29,Office Supplies 29,Office Supplies,253.17,357.79
+30,Furniture 30,Furniture,207.59,313.76
+31,Technology 31,Technology,200.76,333.09
+32,Breakroom 32,Breakroom,102.02,178.08
+33,Office Supplies 33,Office Supplies,8.67,11.19
+34,Furniture 34,Furniture,80.19,141.14
+35,Technology 35,Technology,278.04,334.51
+36,Breakroom 36,Breakroom,83.44,137.83
+37,Office Supplies 37,Office Supplies,150.34,253.52
+38,Furniture 38,Furniture,5.48,7.03
+39,Technology 39,Technology,332.7,482.86
+40,Breakroom 40,Breakroom,65.17,110.08
+41,Office Supplies 41,Office Supplies,109.97,132.91
+42,Furniture 42,Furniture,352.61,556.09
+43,Technology 43,Technology,205.88,345.02
+44,Breakroom 44,Breakroom,339.47,511.85
+45,Office Supplies 45,Office Supplies,257.33,420.87
+46,Furniture 46,Furniture,297.74,397.74
+47,Technology 47,Technology,40.23,53.07
+48,Breakroom 48,Breakroom,218.29,309.51
+49,Office Supplies 49,Office Supplies,205.08,268.17
+50,Furniture 50,Furniture,349.05,491.34
+51,Technology 51,Technology,147.06,260.13
+52,Breakroom 52,Breakroom,240.88,371.92
+53,Office Supplies 53,Office Supplies,27.46,38.55
+54,Furniture 54,Furniture,157.5,214.66
+55,Technology 55,Technology,131.92,233.66
+56,Breakroom 56,Breakroom,63.48,93.11
+57,Office Supplies 57,Office Supplies,327.27,585.24
+58,Furniture 58,Furniture,154.26,232.83
+59,Technology 59,Technology,391.58,592.34
+60,Breakroom 60,Breakroom,237.64,413.0
+61,Office Supplies 61,Office Supplies,243.6,400.88
+62,Furniture 62,Furniture,256.65,397.39
+63,Technology 63,Technology,271.87,395.84
+64,Breakroom 64,Breakroom,63.71,110.02
+65,Office Supplies 65,Office Supplies,178.36,258.08
+66,Furniture 66,Furniture,98.87,173.38
+67,Technology 67,Technology,163.39,202.8
+68,Breakroom 68,Breakroom,42.29,61.66
+69,Office Supplies 69,Office Supplies,387.26,585.42
+70,Furniture 70,Furniture,89.14,157.83
+71,Technology 71,Technology,270.02,364.69
+72,Breakroom 72,Breakroom,122.97,207.04
+73,Office Supplies 73,Office Supplies,350.13,562.27
+74,Furniture 74,Furniture,266.24,434.04
+75,Technology 75,Technology,56.12,88.54
+76,Breakroom 76,Breakroom,338.65,603.79
+77,Office Supplies 77,Office Supplies,378.2,529.33
+78,Furniture 78,Furniture,361.95,520.83
+79,Technology 79,Technology,229.61,303.49
+80,Breakroom 80,Breakroom,61.6,75.79
